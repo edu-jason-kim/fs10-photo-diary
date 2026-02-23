@@ -1,7 +1,9 @@
+# GET http://ec2-13-124-117-117.ap-northeast-2.compute.amazonaws.com/
 GET http://localhost:3000/
 
 ###
 
+# POST http://ec2-13-124-117-117.ap-northeast-2.compute.amazonaws.com/
 POST http://localhost:3000/
 Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
 
@@ -22,7 +24,7 @@ Content-Type: image/jpg
 
 ###
 
-POST http://localhost:3000/
+POST http://ec2-13-124-117-117.ap-northeast-2.compute.amazonaws.com/
 Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
 
 ------WebKitFormBoundary7MA4YWxkTrZu0gW
